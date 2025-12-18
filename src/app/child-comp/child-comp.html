@@ -1,0 +1,101 @@
+<!-- <p>child-comp works!</p>
+
+<form action="/submit">
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Field</th>
+    </tr>
+
+    <tr>
+      <td><label for="fullname">Full Name : </label></td>
+      <td>{{usernames.name}}</td>
+      <td>
+        <input [(ngModel)]="usernames" placeholder="Enter your name:" />
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required />
+      </td>
+    </tr>
+  </table>
+  <tr>
+    <td><label for="id">ID : </label></td>
+    <input type="number" id="id" name="id" placeholder="Enter ID" required />
+    <td></td>
+  </tr>
+  <tr>
+    <td><label for="email">Email : </label></td>
+    <td><input type="email" id="email" name="email" placeholder="Enter your email" required /></td>
+  </tr>
+
+  <tr>
+    <td><label for="role">Role : </label></td>
+    <td><input type="text" id="role" name="role" placeholder="Enter your roll" required /></td>
+  </tr>
+  <button type="submit">Register</button>
+</form> -->
+
+
+<p>child-comp works!</p>
+
+<form action="/submit">
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Field</th>
+    </tr>
+
+    <tr>
+      <td><label for="fullname">Full Name :</label></td>
+      <td>
+        <input
+          type="text"
+          id="fullname"
+          name="fullname"
+          [(ngModel)]="usernames.name"
+          placeholder="Enter your name"
+          required
+        />
+      </td>
+    </tr>
+
+    <tr>
+      <td><label for="id">ID :</label></td>
+      <td>
+        <input
+          type="number"
+          id="id"
+          name="id"
+          placeholder="Enter ID"
+          required
+        />
+      </td>
+    </tr>
+
+    <tr>
+      <td><label for="email">Email :</label></td>
+      <td>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+        />
+      </td>
+    </tr>
+
+    <tr>
+      <td><label for="role">Role :</label></td>
+      <td>
+        <input
+          type="text"
+          id="role"
+          name="role"
+          placeholder="Enter your role"
+          required
+        />
+      </td>
+    </tr>
+  </table>
+
+  <button type="submit">Register</button>
+</form>

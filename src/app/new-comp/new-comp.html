@@ -1,0 +1,29 @@
+<div class="box">
+  <!-- <p>new-comp works!</p> -->
+  <!-- <hr /> -->
+  <div>
+    @if(isVisible()){
+    <p>To Do List </p>
+    }@else{
+    <p>List of Tasks visible after loading.</p>
+    } @defer(on timer(5000)){
+    <ul>
+      @for(task of tasks(); track task.id){
+      <li>{{ task.title }}</li>
+      }
+    </ul>
+    }@placeholder {
+    <p>Loading</p>
+    }
+    <!-- <input [(ngModel)]="tasks().name" placeholder="Task"> -->
+    <button (click)="addTask()">Add Task</button>
+
+    <hr />
+    <p>Counter : {{ counter() }}</p>
+    <button (click)="increase()">Increase</button>
+    <button (click)="decrease()">Decrease</button>
+
+    <p>Welcome back, {{ user().name }}!</p>
+    <input [(ngModel)]="user().name" placeholder="Enter your name:" />
+  </div>
+</div>

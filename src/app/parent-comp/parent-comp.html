@@ -1,0 +1,18 @@
+    <!-- <p>parent-comp works!</p> -->
+    <table>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+    </tr>
+    @for(username of usernames(); track username.id){
+    <tr>
+        <td>{{ username.id }}</td>
+        <td>{{ username.name }}</td>
+        <td>{{ username.email }}</td>
+        <td>{{ username.role }}</td>
+        <td><button onclick="alert()">Edit</button></td>
+    </tr>
+    }
+    </table>

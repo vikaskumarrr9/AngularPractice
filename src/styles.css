@@ -1,0 +1,36 @@
+/* You can add global styles to this file, and also import other style files */
+.box {
+font-family:Georgia, 'Times New Roman', Times, serif;
+
+     margin: auto;
+  padding: 20px;
+  border: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+  background-color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+button{
+  border-radius: 10px;
+  background-color:white;
+  border-color: grey;
+  border-style: solid;
+  margin-right: 2px;
+
+}
+body {
+
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 0, 0, 1),
+    rgba(255, 62, 62, 0.546),
+    rgba(255, 0, 0, 1)
+  );
+  display: flex;
+  justify-content: center; /* Horizontal center */
+  align-items: center; /* Vertical center */
+}
